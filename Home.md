@@ -1,2 +1,2 @@
 Welcome to the AstroParty wiki!
-![](https://1.downloader.disk.yandex.ru/preview/f43cec6afd718a2165cbfbe697a92161890143e0db272b4ce87e08f7fb8a2dee/inf/NIUAcJH09RoxnGPirkvq8W2qy9Bjpp5KtKhdJW4fpSkpfpN4S7I4VJjQcqCqIsQ9F6Xfn2Vb4y2iqlPSzv5SCA%3D%3D?uid=250206731&filename=001.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&tknv=v2&size=285x500)
+![](https://3.downloader.disk.yandex.ru/disk/58d9a5e21990c6df0d2098e186f71de69601113cee9690c2bb63e0de7a391899/58f3dd2f/NIUAcJH09RoxnGPirkvq8a7KefXkYAkEvrEeBaD32Tl0UxINaB-gI7DFKftKjShAEHG0a6hRv9o1lTBIwOPF3w%3D%3D?uid=250206731&filename=001.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&fsize=191846&hid=fa3db53f3cd03f74873f4d5334cfba90&media_type=image&tknv=v2&etag=86b3d3d36be6c933525fd47ac24309ba)
